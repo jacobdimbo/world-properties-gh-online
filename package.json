@@ -1,0 +1,16 @@
+{
+  "name": "world-properties-online",
+  "version": "2.2.0",
+  "description": "World Properties LTD Online Loan Management System built from desktop v2.2 foundation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.2.2",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "xlsx": "^0.18.5"
+  }
+}

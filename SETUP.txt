@@ -1,0 +1,29 @@
+WORLD PROPERTIES LTD — LOAN MANAGEMENT SYSTEM v2.2
+
+This version upgrades the working v2.1 foundation and preserves the existing SQLite database.
+
+Features:
+- World Properties logo throughout login and dashboard
+- Professional dashboard
+- Customer profile fields: full name, Ghana Card PIN, 10-digit phone, house no, area, address, hometown, occupation and branch
+- Loan Applications
+- Loans, Payments, Repayment Schedule
+- Customer Documents menu with auto-filled printable:
+  1. Loan Application Letter
+  2. Terms and Conditions + Acceptance
+  3. Undertaking
+  4. Collateral Agreement
+- Excel reports
+- Password recovery and password preview
+
+Customer data is automatically inserted into the document fields based on the uploaded company templates.
+
+Run:
+  npm install
+  npm start
+
+Login:
+  admin / admin123
+Recovery code (initial): WP-RECOVER-2026
+
+The supplied company documents are preserved under /documents as reference templates.
